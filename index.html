@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Formulaire</title>
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="fontawesome/css/all.min.css">
+    </head>
+    <body>
+        <section class="gauche">
+            <span>
+                <i class="fa-solid fa-xmark"></i>
+            </span>
+            <div class="settings">
+                <span>Settings</span>
+                <form action="">
+                    <div class="full_name">
+                        <label for="full_name">Full Name</label>
+                        <input type="text" id="full_name" name="full_name" required>
+                    </div>
+                    <div class="email">
+                        <label for="Email_Address">Email Address</label>
+                        <input type="text" id="Email_Address" name="Email_Address" required>
+                    </div>
+                    <div class="phone">
+                        <label for="phone_number">Phone Number</label>
+                        <input type="tel" id="phone_number" name="phone_number" required>
+                    </div>
+                    <div class="plan_billing">
+                        <div class="plan">
+                            <label for="plan">Plan</label>
+                            <input type="text" id="plan" name>
+                        </div>
+                        <div class="billing">
+                            <label for="billing">Billing interval</label>
+                            <select name="" id="">
+                                <option value="Monthly">Monthly</option>
+                                <option value="Weekly">Weekly</option>
+                                <option value="Years">Years</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="street">
+                        <label for="Street_Address">Street Address</label>
+                        <input type="text" name="Street_Address" id="treet_Address" required>
+                    </div>
+                    <div class="city_province">
+                        <div class="city">
+                            <label for="City">City</label>
+                            <input type="text" name="City" id="City" required>
+                        </div>
+                        <div class="province">
+                            <label for="Province">Province</label>
+                            <select name="" id="">
+                                <option value="Otario">Otario</option>
+                                <option value="Monreal">Monreal</option>
+                                <option value="Otawa">Otawa</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="zip_country">
+                        <div class="zip">
+                            <label for="Zip/Postal_Code">Zip/Postal Code</label>
+                            <input type="text" name="Zip/Postal_Code" id="Zip/Postal_Code" required>
+                        </div>
+                        <div class="country">
+                            <label for="Country">Country</label>
+                            <select name="" id="">
+                                <option value="Canada">Canada</option>
+                                <option value="USA">USA</option>
+                                <option value="Colombie">Colombie</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="password_confirm">
+                        <div class="password">
+                            <label for="Password">Password</label>
+                            <input type="password" name="Password" id="Password" required>
+                        </div>
+                        <div class="confirm">
+                            <label for="Confirm_Password">Confirm Password</label>
+                            <input type="password" name="Confirm_Password" id="Confirm_Password" required>
+                        </div>
+                    </div>
+                    <div class="btn">
+                        <input type="reset" name="reset" id="reset" value="CANCEL">
+                        <input type="submit" name="submit" id="submit" value="UPDATE">
+                    </div>
+                </form>
+            </div>
+        </section>
+        <section class="droite">
+            <span><i class="fa-sharp fa-solid fa-check"></i></span>
+            <div class="setti_ngs">
+                <span class="set">Settings</span>
+                <hr>
+                <form action="">
+                   <div class="act">
+                        <span>Account</span>
+                        <div class="tout">
+                            <div class="all">
+                                <label for="fu_ll">Full Name</label>
+                                <input type="text" name="fu_ll" id="fu_ll" required> 
+                            </div>
+                            <div class="mail">
+                                <label for="ail">Email Address</label>
+                                <input type="text" name="ail" id="ail" required>
+                            </div>
+                            <div class="hone">
+                                <label for="hon">Phone Number</label>
+                                <input type="text" name="hon" id="hon" required>
+                            </div>
+                        </div>
+                   </div> 
+                   <hr>
+                   <div class="un">
+                        <span>Billing</span>
+                        <div>
+                            <label for="lan">Plan</label>
+                            <input type="text" name="lan" id="lan" required>
+                        </div>
+                        <div>
+                            <label for="val">Billing Interval</label>
+                            <select name="" id="">
+                                <option value="Monthly">Monthly</option>
+                                <option value="Weekly">Weekly</option>
+                                <option value="Years">Years</option>
+                            </select>
+                        </div>
+                   </div>
+                   <div class="deux">
+                        <span>Business Address</span>
+                        <div class="lu">
+                            <label for="tree">Street Address</label>
+                            <input type="text" name="tree" id="tree" required>
+                        </div>
+                        <div class="c_pro">
+                            <div>
+                                <label for="ty">City</label>
+                                <input type="text" name="ty" id="ty" required>
+                            </div>
+                            <div>
+                                <label for="pro">Province</label>
+                                <select name="" id="">
+                                    <option value="Otario">Otario</option>
+                                    <option value="Monreal">Monreal</option>
+                                    <option value="Otawa">Otawa</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="post">
+                            <div>
+                                <label for="zp">ZIP/Postal Code</label>
+                                <input type="text" name="zp" id="zp" required>
+                            </div>
+                            <div>
+                                <label for="count">Country</label>
+                                <select name="" id="">
+                                    <option value="Canada">Canada</option>
+                                    <option value="USA">USA</option>
+                                    <option value="Colombie">Colombie</option>
+                                </select>
+                            </div>
+                        </div>
+                   </div>
+                </form>
+            </div>
+        </section>
+    </body>
+</html>

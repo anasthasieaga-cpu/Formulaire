@@ -1,0 +1,189 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    display: flex;
+}
+.gauche{
+    width: 50%;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+}
+.fa-xmark{
+    font-size: 40px;
+    background-color: black;
+    color: white;
+    padding: 15px 10px;
+    border-radius: 50%;
+}
+.settings{
+    width: 99%;
+    padding: 15px;
+    border-radius: 3px;
+    box-shadow: 0px 0px 5px black;
+}
+.settings span{
+    font-size: 40px;
+    font-weight: bold;
+}
+form{
+    margin-top: 15px;
+    width: 100%;
+}
+.full_name,.email,.phone,.street{
+    display: flex;
+    flex-direction: column;
+    padding: 10px 0;
+}
+.full_name label,.email label,.phone label,.street label{
+    font-size: 20px;
+}
+.full_name input,.email input,.phone input,.street input{
+    width: 99%;
+    height: 35px;
+    background-color: rgb(243, 243, 243);
+    border: none;
+    outline: none;
+}
+.plan_billing,.city_province,.zip_country,.password_confirm{
+    display: flex;
+    padding: 10px;
+    align-items: center;
+    justify-content: center;
+     gap: 20px;
+}
+.plan_billing div,.city_province div,.zip_country div,.country div,.password_confirm div{
+    display: flex;
+    flex-direction: column;
+    width: 100%;  
+}
+.plan_billing div label,.city_province div label,.zip_country div label,.country div label,.password_confirm div label{
+    font-size: 20px;
+}
+.plan_billing div input,.city_province div input,.zip_country div input,.country div input,.password_confirm div input{
+    width: 99%;
+    height: 35px;
+    background-color: rgb(243, 243, 243);
+    border: none;
+    outline: none;
+}
+.plan_billing div select, .city_province div select, .zip_country div select, .password_confirm div select{
+    height: 35px;
+    width: 99%;
+    background-color: rgb(243, 243, 243);
+    border: none;
+    outline: none;
+}
+.btn{
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 20px;
+    padding-right: 20px;
+}
+.btn input[type="reset"]{
+    background-color: white;
+    color: gray;
+    padding: 5px 10px;
+    border: none;
+    font-size: 25px;
+    font-weight: bold;
+}
+.btn input[type="submit"]{
+    background-color: skyblue;
+    color: white;
+    padding: 5px 10px;
+    border: none;
+    font-size: 25px;
+    font-weight: bold;
+    border-radius: 5px;
+}
+.droite{
+    width: 50%;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px; 
+}
+.setti_ngs form{
+    margin-top: 15px;
+    width: 100%;
+}
+.fa-check{
+    font-size: 40px;
+    background-color: green;
+    color: white;
+    padding: 15px 10px;
+    border-radius: 50%;
+}
+.setti_ngs{
+    width: 99%;
+    padding: 15px;
+    border-radius: 3px;
+    box-shadow: 0px 0px 5px black;
+}
+.setti_ngs .set{
+    font-size: 40px;
+    font-weight: bold;    
+}
+.act{
+    display: flex;
+    gap: 100px;
+}
+.act div{
+    display: flex;
+    flex-direction: column;
+    padding: 0 0 10px 0;
+}
+.act div label{
+    font-size: 20px;
+}
+.act div input{
+    width: 99%;
+    height: 35px;
+    background-color: rgb(243, 243, 243);
+    border: none;
+    outline: none;
+    margin-right: 300px;
+} 
+.un{
+    display: flex;
+    padding: 20px 0;
+    gap: 100px;
+}
+.un div{
+    display: flex;
+    flex-direction: column;
+    padding: 0 0 10px 0;
+}
+.un div label{
+    font-size: 20px;
+}
+.un div input{
+    width: 99%;
+    height: 35px;
+    background-color: rgb(243, 243, 243);
+    border: none;
+    outline: none;
+    margin-right: 100px;
+}
+.un div select{
+    width: 99%;
+    height: 35px;
+    background-color: rgb(243, 243, 243);
+    border: none;
+    outline: none;
+    margin-right: 100px;
+}
+.pur{
+    display: flex;
+}
+.deux{
+    display: flex;
+    flex-direction: column;
+}
